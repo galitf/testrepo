@@ -2,6 +2,18 @@
 
 This component can be used for testing Konflux—especially on a local setup (for example when
 [running on Kind](https://github.com/konflux-ci/konflux-ci?tab=readme-ov-file#konflux-ci)).
+TET
+TEST5
+TEST33
+TEST44
+maybe work
+try
+TEST component
+
+TEST
+
+This component can be used for testing Konflux -- specifically on a local setup (e.g.
+when [running on Kind](https://github.com/konflux-ci/konflux-ci?tab=readme-ov-file#konflux-ci)).
 
 You can fork it and adjust the pipelines so they reference your fork.
 
