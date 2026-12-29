@@ -402,6 +402,8 @@ spec:
         - "false"
     - name: tpa-scan
       params:
+      - name: tpa-url
+        value: https://rhda.rhcloud.com/api/v5/analysis
       - name: image-digest
         value: $(tasks.build-image-index.results.IMAGE_DIGEST)
       - name: image-url
